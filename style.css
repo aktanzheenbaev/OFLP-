@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #050510, #000);
+    overflow: hidden;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ===== МЕНЮ ===== */
+#menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    color: #fff;
+    text-align: center;
+    z-index: 10;
+
+    padding: 50px 70px;
+    border-radius: 25px;
+
+    background: rgba(20, 20, 40, 0.6);
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 0 60px rgba(0, 255, 255, 0.3),
+        inset 0 0 30px rgba(0, 255, 255, 0.1);
+
+    animation: fadeIn 0.6s ease;
+}
+
+/* ===== ВЕРХНЯЯ ПАНЕЛЬ ===== */
+#topUI {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 0 25px;
+
+    box-sizing: border-box;
+    z-index: 20;
+
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.3);
+    border-bottom: 1px solid rgba(0,255,255,0.2);
+}
+
+/* ОЧКИ */
+#score {
+    color: #00ffff;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 0 0 15px #00ffff;
+}
+
+/* РЕКОРД */
+#rating {
+    color: #ffcc00;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ffcc00;
+}
+
+/* ===== КНОПКИ ===== */
+button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #00ffff, #0077ff);
+    color: #000;
+    font-weight: bold;
+
+    box-shadow: 0 0 20px rgba(0,255,255,0.8);
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow:
+        0 0 30px rgba(0,255,255,1),
+        0 0 60px rgba(0,119,255,0.8);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ===== МИНИКАРТА ===== */
+#minimap {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+
+    width: 200px;
+    height: 200px;
+
+    background: rgba(0,0,0,0.6);
+    border: 1px solid #00ffff;
+    border-radius: 10px;
+
+    z-index: 20;
+}
+
+/* ===== АНИМАЦИЯ ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -60%) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
